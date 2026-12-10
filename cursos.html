@@ -1,163 +1,180 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cursos</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+      }
 
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
 
-        h1 {
-            color: white;
-            text-align: center;
-            margin-bottom: 40px;
-            font-size: 2.5em;
-        }
+      h1 {
+        color: white;
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2.5em;
+      }
 
-        .cursos-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 20px;
-        }
+      .cursos-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+      }
 
-        .curso-card {
-            background: white;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
+      .curso-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
 
-        .curso-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
-        }
+      .curso-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+      }
 
-        .curso-header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 20px;
-            height: 100px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2em;
-            font-weight: bold;
-            text-align: center;
-        }
+      .curso-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 20px;
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2em;
+        font-weight: bold;
+        text-align: center;
+      }
 
-        .curso-body {
-            padding: 20px;
-        }
+      .curso-body {
+        padding: 20px;
+      }
 
-        .curso-body p {
-            color: #666;
-            margin-bottom: 15px;
-            line-height: 1.6;
-        }
+      .curso-body p {
+        color: #666;
+        margin-bottom: 15px;
+        line-height: 1.6;
+      }
 
-        .nivel {
-            display: inline-block;
-            background: #667eea;
-            color: white;
-            padding: 5px 10px;
-            border-radius: 20px;
-            font-size: 0.85em;
-            margin-bottom: 15px;
-        }
+      .nivel {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-size: 0.85em;
+        margin-bottom: 15px;
+      }
 
-        button {
-            background: #667eea;
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 1em;
-            transition: background 0.3s ease;
-            width: 100%;
-        }
+      button {
+        background: #667eea;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1em;
+        transition: background 0.3s ease;
+        width: 100%;
+      }
 
-        button:hover {
-            background: #764ba2;
-        }
+      button:hover {
+        background: #764ba2;
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
     <div class="container">
-        <h1>📚 Cursos Disponibles</h1>
+      <h1>📚 Cursos Disponibles</h1>
 
-        <div class="cursos-grid">
-            <div class="curso-card">
-                <div class="curso-header">HTML & CSS Fundamentos</div>
-                <div class="curso-body">
-                    <span class="nivel">Principiante</span>
-                    <p>Aprende los conceptos básicos de HTML y CSS para crear páginas web atractivas.</p>
-                    <button>Inscribirse</button>
-                </div>
-            </div>
-
-            <div class="curso-card">
-                <div class="curso-header">JavaScript Avanzado</div>
-                <div class="curso-body">
-                    <span class="nivel">Intermedio</span>
-                    <p>Domina JavaScript con funciones, callbacks, promesas y async/await.</p>
-                    <button>Inscribirse</button>
-                </div>
-            </div>
-
-            <div class="curso-card">
-                <div class="curso-header">React desde Cero</div>
-                <div class="curso-body">
-                    <span class="nivel">Intermedio</span>
-                    <p>Construye aplicaciones modernas con React, componentes y hooks.</p>
-                    <button>Inscribirse</button>
-                </div>
-            </div>
-
-            <div class="curso-card">
-                <div class="curso-header">Node.js Backend</div>
-                <div class="curso-body">
-                    <span class="nivel">Avanzado</span>
-                    <p>Crea servidores escalables con Node.js, Express y bases de datos.</p>
-                    <button>Inscribirse</button>
-                </div>
-            </div>
-
-            <div class="curso-card">
-                <div class="curso-header">Bases de Datos SQL</div>
-                <div class="curso-body">
-                    <span class="nivel">Intermedio</span>
-                    <p>Aprende SQL, diseño de bases de datos y optimización de consultas.</p>
-                    <button>Inscribirse</button>
-                </div>
-            </div>
-
-            <div class="curso-card">
-                <div class="curso-header">Web Design Responsivo</div>
-                <div class="curso-body">
-                    <span class="nivel">Principiante</span>
-                    <p>Diseña sitios web que se adapten a cualquier dispositivo con Mobile First.</p>
-                    <button>Inscribirse</button>
-                </div>
-            </div>
+      <div class="cursos-grid">
+        <div class="curso-card">
+          <div class="curso-header">HTML & CSS Fundamentos</div>
+          <div class="curso-body">
+            <span class="nivel">Principiante</span>
+            <p>
+              Aprende los conceptos básicos de HTML y CSS para crear páginas web
+              atractivas.
+            </p>
+            <button>Inscribirse</button>
+          </div>
         </div>
+
+        <div class="curso-card">
+          <div class="curso-header">JavaScript Avanzado</div>
+          <div class="curso-body">
+            <span class="nivel">Intermedio</span>
+            <p>
+              Domina JavaScript con funciones, callbacks, promesas y
+              async/await.
+            </p>
+            <button>Inscribirse</button>
+          </div>
+        </div>
+
+        <div class="curso-card">
+          <div class="curso-header">React desde Cero</div>
+          <div class="curso-body">
+            <span class="nivel">Intermedio</span>
+            <p>
+              Construye aplicaciones modernas con React, componentes y hooks.
+            </p>
+            <button>Inscribirse</button>
+          </div>
+        </div>
+
+        <div class="curso-card">
+          <div class="curso-header">Node.js Backend</div>
+          <div class="curso-body">
+            <span class="nivel">Avanzado</span>
+            <p>
+              Crea servidores escalables con Node.js, Express y bases de datos.
+            </p>
+            <button>Inscribirse</button>
+          </div>
+        </div>
+
+        <div class="curso-card">
+          <div class="curso-header">Bases de Datos SQL</div>
+          <div class="curso-body">
+            <span class="nivel">Intermedio</span>
+            <p>
+              Aprende SQL, diseño de bases de datos y optimización de consultas.
+            </p>
+            <button>Inscribirse</button>
+          </div>
+        </div>
+
+        <div class="curso-card">
+          <div class="curso-header">Web Design Responsivo</div>
+          <div class="curso-body">
+            <span class="nivel">Principiante</span>
+            <p>
+              Diseña sitios web que se adapten a cualquier dispositivo con
+              Mobile First.
+            </p>
+            <button>Inscribirse</button>
+          </div>
+        </div>
+      </div>
     </div>
-</body>
+  </body>
 </html>
