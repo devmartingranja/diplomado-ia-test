@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Docentes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .docentes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .docente-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .docente-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        }
+
+        .avatar {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+        }
+
+        .docente-info {
+            padding: 25px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .docente-info h3 {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .especialidad {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 0.95em;
+            margin-bottom: 15px;
+        }
+
+        .bio {
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            flex: 1;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .stars {
+            color: #ffc107;
+            font-size: 1.1em;
+        }
+
+        .rating-num {
+            color: #999;
+            font-size: 0.9em;
+        }
+
+        .experience {
+            display: flex;
+            gap: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            font-size: 0.9em;
+        }
+
+        .exp-item {
+            flex: 1;
+            text-align: center;
+        }
+
+        .exp-number {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.5em;
+        }
+
+        .exp-label {
+            color: #999;
+            font-size: 0.85em;
+        }
+
+        .contact-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: opacity 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .docentes-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>👨‍🏫 Nuestro Equipo Docente</h1>
+            <p>Profesionales experimentados comprometidos con tu aprendizaje</p>
+        </div>
+
+        <div class="docentes-grid">
+            <!-- Docente 1 -->
+            <div class="docente-card">
+                <div class="avatar">👨‍💻</div>
+                <div class="docente-info">
+                    <h3>Carlos Martínez</h3>
+                    <div class="especialidad">Desarrollo Web Full Stack</div>
+                    <p class="bio">Ingeniero en sistemas con 10+ años de experiencia en desarrollo web. Especialista en JavaScript, React y Node.js.</p>
+
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-num">4.9/5 (145 reseñas)</span>
+                    </div>
+
+                    <div class="experience">
+                        <div class="exp-item">
+                            <div class="exp-number">12+</div>
+                            <div class="exp-label">Años Experiencia</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">500+</div>
+                            <div class="exp-label">Estudiantes</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">15</div>
+                            <div class="exp-label">Proyectos</div>
+                        </div>
+                    </div>
+
+                    <button class="contact-btn">Contactar</button>
+                </div>
+            </div>
+
+            <!-- Docente 2 -->
+            <div class="docente-card">
+                <div class="avatar">👩‍💼</div>
+                <div class="docente-info">
+                    <h3>María García</h3>
+                    <div class="especialidad">Diseño UI/UX & Frontend</div>
+                    <p class="bio">Diseñadora gráfica y desarrolladora frontend. Experta en HTML, CSS, figma y diseño responsivo.</p>
+
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-num">4.95/5 (128 reseñas)</span>
+                    </div>
+
+                    <div class="experience">
+                        <div class="exp-item">
+                            <div class="exp-number">8+</div>
+                            <div class="exp-label">Años Experiencia</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">380+</div>
+                            <div class="exp-label">Estudiantes</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">12</div>
+                            <div class="exp-label">Proyectos</div>
+                        </div>
+                    </div>
+
+                    <button class="contact-btn">Contactar</button>
+                </div>
+            </div>
+
+            <!-- Docente 3 -->
+            <div class="docente-card">
+                <div class="avatar">👨‍🔬</div>
+                <div class="docente-info">
+                    <h3>Juan López</h3>
+                    <div class="especialidad">Bases de Datos & Backend</div>
+                    <p class="bio">Especialista en SQL, NoSQL y arquitectura de bases de datos. Certificado en seguridad de datos.</p>
+
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-num">4.8/5 (95 reseñas)</span>
+                    </div>
+
+                    <div class="experience">
+                        <div class="exp-item">
+                            <div class="exp-number">15+</div>
+                            <div class="exp-label">Años Experiencia</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">420+</div>
+                            <div class="exp-label">Estudiantes</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">20</div>
+                            <div class="exp-label">Proyectos</div>
+                        </div>
+                    </div>
+
+                    <button class="contact-btn">Contactar</button>
+                </div>
+            </div>
+
+            <!-- Docente 4 -->
+            <div class="docente-card">
+                <div class="avatar">👩‍💻</div>
+                <div class="docente-info">
+                    <h3>Andrea Rodríguez</h3>
+                    <div class="especialidad">React & JavaScript Avanzado</div>
+                    <p class="bio">Desarrolladora Senior especializada en frameworks modernos. Contribuidora en proyectos de código abierto.</p>
+
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-num">4.92/5 (157 reseñas)</span>
+                    </div>
+
+                    <div class="experience">
+                        <div class="exp-item">
+                            <div class="exp-number">9+</div>
+                            <div class="exp-label">Años Experiencia</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">520+</div>
+                            <div class="exp-label">Estudiantes</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">18</div>
+                            <div class="exp-label">Proyectos</div>
+                        </div>
+                    </div>
+
+                    <button class="contact-btn">Contactar</button>
+                </div>
+            </div>
+
+            <!-- Docente 5 -->
+            <div class="docente-card">
+                <div class="avatar">👨‍🎓</div>
+                <div class="docente-info">
+                    <h3>Roberto Fernández</h3>
+                    <div class="especialidad">DevOps & Cloud Computing</div>
+                    <p class="bio">Ingeniero DevOps certificado AWS y Docker. Experto en infraestructura y deployment automático.</p>
+
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-num">4.85/5 (112 reseñas)</span>
+                    </div>
+
+                    <div class="experience">
+                        <div class="exp-item">
+                            <div class="exp-number">11+</div>
+                            <div class="exp-label">Años Experiencia</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">310+</div>
+                            <div class="exp-label">Estudiantes</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">22</div>
+                            <div class="exp-label">Proyectos</div>
+                        </div>
+                    </div>
+
+                    <button class="contact-btn">Contactar</button>
+                </div>
+            </div>
+
+            <!-- Docente 6 -->
+            <div class="docente-card">
+                <div class="avatar">👩‍🏫</div>
+                <div class="docente-info">
+                    <h3>Laura Sánchez</h3>
+                    <div class="especialidad">Testing & QA Automation</div>
+                    <p class="bio">Especialista en pruebas automatizadas y aseguramiento de calidad. Certificada en ISTQB.</p>
+
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-num">4.88/5 (103 reseñas)</span>
+                    </div>
+
+                    <div class="experience">
+                        <div class="exp-item">
+                            <div class="exp-number">10+</div>
+                            <div class="exp-label">Años Experiencia</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">290+</div>
+                            <div class="exp-label">Estudiantes</div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-number">16</div>
+                            <div class="exp-label">Proyectos</div>
+                        </div>
+                    </div>
+
+                    <button class="contact-btn">Contactar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
